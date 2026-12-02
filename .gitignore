@@ -1,0 +1,21 @@
+# Kebergantungan
+node_modules/
+dist/
+
+# Fail persekitaran (jangan commit ke GitHub)
+.env
+.env.local
+.env.*.local
+
+# Log
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.suo
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
